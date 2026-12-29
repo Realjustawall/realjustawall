@@ -26,7 +26,15 @@
 
 ## What I’ve Built
 
-**MOST STARRED PROJECTS**
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/projects-dark-mobile.png">
+  <source media="(max-width: 600px)" srcset="./assets/projects-light-mobile.png">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.png">
+  <img src="./assets/projects-light.png" width="100%" alt="Most starred projects, from FlowNeo with 38 stars to MehrChat and SMCP with 5 each. Expand Project links and descriptions for all eight repositories.">
+</picture>
+
+<details>
+<summary>Project links and descriptions</summary>
 
 | Stars | Project | What it does |
 | ---: | :--- | :--- |
@@ -39,34 +47,16 @@
 | **5 ★** | [**MehrChat**](https://github.com/Realjustawall/MehrChat) | A Python chat platform focused on privacy. |
 | **5 ★** | [**SMCP**](https://github.com/Realjustawall/SMCP) | Python tooling for MCP servers and clients with capability-based access. |
 
+</details>
+
 ## More Projects
 
-<table>
-  <thead>
-    <tr>
-      <th width="33%" align="left"><a href="https://github.com/Realjustawall/reptoc">REPTOC ↗</a></th>
-      <th width="33%" align="left"><a href="https://github.com/Realjustawall/perfect-study">Perfect Study ↗</a></th>
-      <th width="34%" align="left"><a href="https://github.com/Realjustawall/NriOS">NriOS ↗</a></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>
-        <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/reptoc-dark.png"><img src="./assets/reptoc-light.png" alt="" width="100%"></picture><br>
-        A web novel platform built with TypeScript.
-      </td>
-      <td>
-        <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/perfect-study-dark.png"><img src="./assets/perfect-study-light.png" alt="" width="100%"></picture><br>
-        A project for studying with AI.
-      </td>
-      <td>
-        <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nrios-dark.png"><img src="./assets/nrios-light.png" alt="" width="100%"></picture><br>
-        A Rust-first operating system for ESP and other microcontrollers.
-      </td>
-    </tr>
-  </tbody>
-</table>
+<div align="center">
+<a href="https://github.com/Realjustawall/reptoc"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/reptoc-dark.png"><img src="./assets/reptoc-light.png" alt="REPTOC — A web novel platform built with TypeScript." width="32%"></picture></a> <a href="https://github.com/Realjustawall/perfect-study"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/perfect-study-dark.png"><img src="./assets/perfect-study-light.png" alt="Perfect Study — A project for studying with AI." width="32%"></picture></a> <a href="https://github.com/Realjustawall/NriOS"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nrios-dark.png"><img src="./assets/nrios-light.png" alt="NriOS — A Rust-first operating system for ESP and other microcontrollers." width="32%"></picture></a>
+</div>
 
-<p align="right">
+<br>
+
+<div align="right">
   <a href="https://github.com/Realjustawall?tab=repositories"><kbd>Browse all repositories ↗</kbd></a>
-</p>
+</div>
